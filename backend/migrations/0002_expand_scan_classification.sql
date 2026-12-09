@@ -1,0 +1,1 @@
+ALTER TABLE scans MODIFY COLUMN classification VARCHAR(32) NOT NULL;
